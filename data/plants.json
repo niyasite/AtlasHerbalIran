@@ -1,0 +1,921 @@
+{
+  "خراسان رضوی": [
+    {
+      "name": "اسفند",
+      "scientific": "Peganum harmala",
+      "image": "img/plants/sfand.jpg",
+      "benefits": [
+        "ضد میکروب",
+        "دارای ترکیبات آنتی اکسیدانی",
+        "تسکین درد دندان"
+      ]
+    },
+    {
+      "name": "آنغوزه",
+      "scientific": "Ferula assa-foetida",
+      "image": "img/plants/anghoozeh.jpg",
+      "benefits": [
+        "بهبود مشکلات گوارشی",
+        "ضد نفخ",
+        "دارای خواص ضد میکروبی و خلط آور"
+      ]
+    },
+    {
+      "name": "کاکوتی",
+      "scientific": "Ziziphora clinopodioides",
+      "image": "img/plants/kakooti.jpg",
+      "benefits": [
+        "کمک به درمان سرماخوردگی",
+        "ضدعفونی کننده",
+        "بهبود هضم غذا و کاهش دل درد"
+      ]
+    }
+  ],
+
+  "فارس": [
+    {
+      "name": "آویشن شیرازی",
+      "scientific": "Zataria multiflora",
+      "image": "img/plants/shirazi-thyme.jpg",
+      "benefits": [
+        "ضدعفونی کننده",
+        "ضد سرفه",
+        "کمک به گوارش"
+      ]
+    },
+    {
+      "name": "آنغوزه",
+      "scientific": "Ferula assa-foetida",
+      "image": "img/plants/anghoozeh.jpg",
+      "benefits": [
+        "ضدنفخ",
+        "کمک به بهبود مشکلات گوارشی",
+        "دارای خواص ضدمیکروبی"
+      ]
+    },
+    {
+      "name": "کبر (لگجی)",
+      "scientific": "Capparis spinosa",
+      "image": "img/plants/kabr.jpg",
+      "benefits": [
+        "دارای خواص آنتی اکسیدانی",
+        "کمک به سلامت کبد",
+        "کاربرد در طب سنتی"
+      ]
+    }
+  ],
+
+  "یزد": [
+    {
+      "name": "خارشتر",
+      "scientific": "Alhagi maurorum",
+      "image": "img/plants/kharshotor.jpg",
+      "benefits": [
+        "کمک به دفع سنگ کلیه",
+        "دارای خواص ضدالتهابی",
+        "مدر (افزایش دهنده دفع ادرار)"
+      ]
+    },
+    {
+      "name": "قیچ",
+      "scientific": "Zygophyllum eurypterum",
+      "image": "img/plants/qich.jpg",
+      "benefits": [
+        "دارای ترکیبات آنتی اکسیدانی",
+        "مورد استفاده در طب سنتی",
+        "مقاوم به خشکی"
+      ]
+    },
+    {
+      "name": "درمنه دشتی",
+      "scientific": "Artemisia sieberi",
+      "image": "img/plants/dermeh.jpg",
+      "benefits": [
+        "کمک به بهبود مشکلات گوارشی",
+        "ضدعفونی کننده",
+        "دارای خواص ضدانگلی"
+      ]
+    }
+  ],
+
+
+  "گیلان": [
+    {
+      "name": "چای",
+      "scientific": "Camellia sinensis",
+      "image": "img/plants/chay.jpg",
+      "benefits": [
+        "آنتی اکسیدان قوی",
+        "کمک به سلامت قلب",
+        "افزایش تمرکز"
+      ]
+    },
+    {
+      "name": "زالزالک",
+      "scientific": "Crataegus spp",
+      "image": "img/plants/zalzalak.jpg",
+      "benefits": [
+        "آرامش بخش ملایم",
+        "کمک به سلامت قلب و فشار خون",
+        "آنتی اکسیدان قوی"
+      ]
+    },
+    {
+      "name": "فندق وحشی",
+      "scientific": "Corylus avellana",
+      "image": "img/plants/nut.jpg",
+      "benefits": [
+        "تقویت قلب",
+        "سرشار از چربی های مفید",
+        "انرژی زا"
+      ]
+    }
+  ],
+  "کرمان": [
+    {
+      "name": "بنه (پسته وحشی)",
+      "scientific": "Pistacia atlantica",
+      "image": "img/plants/beneh.jpg",
+      "benefits": [
+        "کمک به سلامت دستگاه گوارش",
+        "تقویت سیستم ایمنی بدن",
+        "کمک به سلامت پوست و لثه"
+      ]
+    },
+    {
+      "name": "زیره سیاه کرمانی",
+      "scientific": "Bunium persicum",
+      "image": "img/plants/zirahsiyah.jpg",
+      "benefits": [
+        "کمک به هضم غذا",
+        "کمک به بهبود اشتها",
+        "کاهش نفخ"
+      ]
+    },
+    {
+      "name": "درمنه کوهی",
+      "scientific": "Artemisia aucheri",
+      "image": "img/plants/dermeh.jpg",
+      "benefits": [
+        "ضدالتهاب",
+        "کمک به بهبود مشکلات گوارشی",
+        "کمک به کاهش برخی ناراحتی های تنفسی"
+      ]
+    }
+  ],
+  "خوزستان": [
+    {
+      "name": "کنار",
+      "scientific": "Ziziphus spina-christi",
+      "image": "img/plants/konar.jpg",
+      "benefits": [
+        "کمک به سلامت پوست و مو",
+        "دارای خواص ضدالتهابی",
+        "سرشار از مواد مغذی"
+      ]
+    },
+    {
+      "name": "استبرق",
+      "scientific": "Calotropis procera",
+      "image": "img/plants/stabragh.jpg",
+      "benefits": [
+        "دارای خواص ضدمیکروبی و ضدالتهابی",
+        "کمک به بهبود برخی بیماری های پوستی",
+        "درمان اسهال خونی"
+      ]
+    },
+    {
+      "name": "جاز",
+      "scientific": "Prosopis cineraria",
+      "image": "img/plants/gaz.jpg",
+      "benefits": [
+        "کمک به کنترل اسهال",
+        "دارای خواص ضدالتهابی",
+        "کمک به بهبود برخی مشکلات گوارشی"
+      ]
+    }
+  ],
+  "اصفهان": [
+    {
+      "name": "کرفس کوهی (کلوس)",
+      "scientific": "Kelussia odoratissima",
+      "image": "img/plants/karafs.jpg",
+      "benefits": [
+        "کمک به هضم غذا",
+        "پیشگیری و درمان سرطان",
+        "کمک به درمان فشار خون"
+      ]
+    },
+    {
+      "name": "آویشن کوهی",
+      "scientific": "Thymus kotschyanus",
+      "image": "img/plants/avishankoohi.jpg",
+      "benefits": [
+        "ضدباکتری و ضدقارچ",
+        "کمک به درمان سرفه و سرماخوردگی",
+        "بهبود دلپیچه و سکسکه"
+      ]
+    },
+    {
+      "name": "موسیر",
+      "scientific": "Allium hirtifolium",
+      "image": "img/plants/moosir.jpg",
+      "benefits": [
+        "کمک به سلامت قلب",
+        "سرشار از آنتی اکسیدان",
+        "سم زدایی کبد"
+      ]
+    }
+  ],
+  "اردبیل": [
+     {
+      "name": "پونه کوهی",
+      "scientific": "Mentha longifolia",
+      "image": "img/plants/pooneh.jpg",
+      "benefits": [
+        "ضد نفخ",
+        "خوشبو کننده",
+        "کمک به هضم"]
+    },
+    {
+      "name": "کاسنی",
+      "scientific": "Cichorium intybus",
+      "image": "img/plants/kasni.jpg",
+      "benefits": [
+        "کمک به کبد",
+        "کمک به هضم",
+        "سرشار از آنتی اکسیدان"]
+    },
+    {
+      "name": "بومادران",
+      "scientific": "Achillea millefolium",
+      "image": "img/plants/bomadran.jpg",
+      "benefits": [
+        "ضد التهاب",
+        "کمک به هضم",
+        "دارای آنتی اکسیدان"]
+    }
+  ],
+  "مازندران": [
+    {
+      "name": "ازگیل جنگلی",
+      "scientific": "Mespilus germanica",
+      "image": "img/plants/azgil.jpg",
+      "benefits": [
+        "میوه سرشار از ویتامین C",
+        "کمک به سلامت دستگاه گوارش",
+        "کمک به تنظیم عملکرد روده"
+      ]
+    },
+    {
+      "name": "شمشاد هیرکانی",
+      "scientific": "Buxus hyrcana",
+      "image": "img/plants/shemshad.jpg",
+      "benefits": [
+        "دارای ترکیبات زیست فعال",
+        "دارای خواص ضدالتهابی",
+        "استفاده در مطالعات داروسازی"
+      ]
+    },
+    {
+      "name": "انجیلی",
+      "scientific": "Parrotia persica",
+      "image": "img/plants/angili.jpg",
+      "benefits": [
+        "دارای ترکیبات فنولی مفید",
+        "کمک به کاهش التهاب",
+        "دارای اثرات محافظتی بر سلول ها"
+      ]
+    }
+  ],
+  "خراسان جنوبی": [
+    {
+      "name": "زرشک وحشی",
+      "scientific": "Berberis integerrima",
+      "image": "img/plants/zereshk.jpg",
+      "benefits": [
+        "کمک به سلامت کبد",
+        "کمک به تنظیم فشار خون",
+        "کاهش حرارت بدن"
+      ]
+    },
+    {
+      "name": "اسفند",
+      "scientific": "Peganum harmala",
+      "image": "img/plants/melissa.jpg",
+      "benefits": [
+        "درمان روماتیسم",
+        "افزایش ترشح شیر",
+        "دفع کرم های روده"
+      ]
+    },
+    {
+      "name": "کُما",
+      "scientific": "Ferula ovina",
+      "image": "img/plants/rose.jpg",
+      "benefits": [
+        "کمک به هضم غذا",
+        "دارای خواص ضدالتهابی",
+        "تقویت خلق و خو"
+      ]
+    }
+  ],
+  "خراسان شمالی": [
+    {
+      "name": "گون",
+      "scientific": "Astragalus gossypinus",
+      "image": "img/plants/sahandan.jpg",
+      "benefits": [
+        "تولید کتیرا",
+        "کمک به تقویت سیستم ایمنی بدن",
+        "کمک به ترمیم زخم ها"
+      ]
+    },
+    {
+      "name": "شیرین بیان",
+      "scientific": "Glycyrrhiza glabra",
+      "image": "img/plants/shirinbayan.jpg",
+      "benefits": [
+        "کمک به گلو",
+        "کمک به معده",
+        "تقویت سیستم ایمنی"]
+    },
+     {
+      "name": "موسیر",
+      "scientific": "Allium hirtifolium",
+      "image": "img/plants/moosir.jpg",
+      "benefits": [
+        "کمک به سلامت قلب",
+        "سرشار از آنتی اکسیدان",
+        "سم زدایی کبد"
+      ]
+    }
+  ],
+  "آذربایجان غربی": [
+    {
+      "name": "آویشن کوهی",
+      "scientific": "Thymus kotschyanus",
+      "image": "img/plants/avishankoohi.jpg",
+      "benefits": [
+        "ضدباکتری و ضدقارچ",
+        "کمک به درمان سرفه و سرماخوردگی",
+        "بهبود هضم غذا"
+      ]
+    },
+    {
+      "name": "ریواس",
+      "scientific": "Rheum ribes",
+      "image": "img/plants/rivas.jpg",
+      "benefits": [
+        "سرشار از ویتامین C",
+        "آنتی اکسیدان",
+        "کمک به هضم و افزایش اشتها"
+      ]
+    },
+    {
+      "name": "باریجه",
+      "scientific": "Ferula gummosa",
+      "image": "img/plants/barigeh.jpg",
+      "benefits": [
+        "ضدالتهاب",
+        "خلط آور",
+        "کمک به سلامت دستگاه تنفسی"
+      ]
+    }
+  ],
+  "آذربایجان شرقی": [
+    {
+      "name": "سهندان",
+      "scientific": "Astragalus gossypinus",
+      "image": "img/plants/sahandan.jpg",
+      "benefits": [
+        "دارای ترکیبات آنتی اکسیدانی",
+        "کمک به بهبود زخم ها",
+        "تولید کتیرا"
+      ]
+    },
+    {
+      "name": "آویشن کوهی",
+      "scientific": "Thymus kotschyanus",
+      "image": "img/plants/avishankoohi.jpg",
+      "benefits": [
+        "کمک به درمان سرفه و سرماخوردگی",
+        "بهبود هضم غذا",
+        "ضدباکتری و ضدقارچ"
+      ]
+    },
+    {
+      "name": "کنگر",
+      "scientific": "Gundelia tournefortii",
+      "image": "img/plants/kongor.jpg",
+      "benefits": [
+        "سرشار از فیبر",
+        " کمک به سلامت کبد",
+        "کمک به کاهش چربی خون"
+      ]
+    }
+  ],
+  "گلستان": [
+    {
+      "name": "توسکا",
+      "scientific": "Alnus subcordata",
+      "image": "img/plants/toska.jpg",
+      "benefits": [
+        " قابض",
+        "ترمیم کننده زخم",
+        " ضدعفونی کننده"
+      ]
+    },
+    {
+      "name": "ممرز",
+      "scientific": "Carpinus betulus",
+      "image": "img/plants/mamrz.jpg",
+      "benefits": [
+        "التیام بخش",
+        "کمک کننده گوارش",
+        "قابض"
+      ]
+    },
+    {
+      "name": "سرخدار",
+      "scientific": "Taxus baccata",
+      "image": "img/plants/sorkhdar.jpg",
+      "benefits": [
+        "ضدسرطان",
+        "سمی (در مصرف مستقیم)",
+        "آنتی تومور"
+      ]
+    }
+  ],
+  "سیستان و بلوچستان": [
+    {
+      "name": "گز روغنی",
+      "scientific": "Salvadora persica",
+      "image": "img/plants/gazroghani.jpg",
+      "benefits": [
+        "کمک به سلامت دهان و دندان",
+        "دارای خواص ضدمیکروبی",
+        "استفاده سنتی به عنوان مسواک طبیعی"
+      ]
+    },
+    {
+      "name": "کهور ایرانی",
+      "scientific": "Prosopis cineraria",
+      "image": "img/plants/kahoor.jpg",
+      "benefits": [
+        "کمک به کنترل اسهال",
+        "دارای خواص ضدالتهابی",
+        "کمک به بهبود برخی مشکلات گوارشی"
+      ]
+    },
+    {
+      "name": "مورینگا",
+      "scientific": "Moringa peregrina",
+      "image": "img/plants/Moringa.jpg",
+      "benefits": [
+        "دارای روغن ارزشمند",
+        "کمک به سلامت قلب",
+        "کمک به تقویت سیستم ایمنی بدن"
+      ]
+    }
+  ],
+  "ایلام": [
+    {
+      "name": "بنه",
+      "scientific": "Pistacia atlantica",
+      "image": "img/plants/beneh.jpg",
+      "benefits": [
+        "تقویت ایمنی",
+        "ضد باکتری",
+        "مفید برای قلب"
+      ]
+    },
+    {
+      "name": "مورد",
+      "scientific": "Myrtus communis",
+      "image": "img/plants/mord.jpg",
+      "benefits": [
+        "ضدعفونی کننده",
+        "تقویت پوست",
+        "خوشبو کننده طبیعی"
+      ]
+    },
+    {
+      "name": "کلخنگ",
+      "scientific": "Pyrus glabra",
+      "image": "img/plants/kalangak.jpg",
+      "benefits": [
+        "آنتی اکسیدان",
+        "کمک به گوارش",
+        "تسریع هضم"]
+    }
+  ],
+  "بوشهر": [
+    {
+      "name": "انار شیطان",
+      "scientific": "Tecomella undulata",
+      "image": "img/plants/anarshytan.jpg",
+      "benefits": [
+        "کمک به قاعدگی",
+        "مفید برای زنان باردار",
+        "کمک به بهبود دیابت"]
+    },
+    {
+      "name": "لگجی",
+      "scientific": "Capparis spinosa",
+      "image": "img/plants/lagji.jpg",
+      "benefits": [
+        "ضدعفونی کننده کلیه",
+        "مفید برای پوست",
+        "مفید برای کبد"]
+    },
+    {
+      "name": "کنار",
+      "scientific": "Ziziphus spina-christi",
+      "image": "img/plants/konar.jpg",
+      "benefits": [
+        "تقویت مو",
+        "ترمیم زخم",
+        "ضد التهاب"]
+    }
+  ],
+
+  "تهران": [
+    {
+      "name": "آویشن البرزی",
+      "scientific": "Thymus kotschyanus",
+      "image": "img/plants/avishanalborzi.jpg",
+      "benefits": [
+        "ضد سرفه",
+        "ضد باکتری",
+        "کمک به هضم"]
+    },
+    {
+      "name": "والک",
+      "scientific": "Allium paradoxum",
+      "image": "img/plants/valk.jpg",
+      "benefits": [
+        "تقویت ایمنی",
+        "کاهش فشار خون",
+        "آنتی اکسیدان"]
+    },
+    {
+      "name": "باریجه",
+      "scientific": "Ferula gummosa",
+      "image": "img/plants/barigeh.jpg",
+      "benefits": ["کمک به تنفس"
+      , "ضد التهاب",
+        "کمک به هضم"]
+    }
+  ],
+
+  "چهارمحال و بختیاری": [
+    {
+      "name": "موسیر",
+      "scientific": "Allium hirtifolium",
+      "image": "img/plants/moosir.jpg",
+      "benefits": [
+        "کاهش کلسترول",
+        "تقویت سیستم ایمنی",
+        "سلامت قلب"]
+    },
+    {
+      "name": "کرفس کوهی",
+      "scientific": "Kelussia odoratissima",
+      "image": "img/plants/karafs.jpg",
+      "benefits": [
+        "کمک به قلب",
+        "بهبود هضم",
+        "ضد التهاب"]
+    },
+    {
+      "name": "شنگ",
+      "scientific": "Tragopogon graminifolius",
+      "image": "img/plants/shang.jpg",
+      "benefits": [
+        "کمک به گوارش",
+        "آنتی اکسیدان",
+        "سرشار از مواد معدنی"]
+    }
+  ],
+  "زنجان": [
+    {
+      "name": "گل گاوزبان ایرانی",
+      "scientific": "Echium amoenum",
+      "image": "img/plants/golgavzaban.jpg",
+      "benefits": [
+         "کاهش استرس",
+        "کمک به خواب",
+        "دارای آنتی اکسیدان"]
+    },
+    {
+      "name": "درمنه",
+      "scientific": "Artemisia sieberi",
+      "image": "img/plants/dermeh.jpg",
+      "benefits": [
+        "ضد باکتری",
+        "کمک به هضم",
+        "ضد التهاب"]
+    },
+    {
+      "name": "گون",
+      "scientific": "Astragalus spp.",
+      "image": "img/plants/sahandan.jpg",
+      "benefits": [
+        "تقویت سیستم ایمنی",
+        "تولید کتیرا",
+        "کمک به ترمیم بافت"]
+    }
+  ],
+
+  "سمنان": [
+    {
+      "name": "آنغوزه",
+      "scientific": "Ferula assa-foetida",
+      "image": "img/plants/anghoozeh.jpg",
+      "benefits": [
+        "ضد نفخ",
+        "کمک به تنفس",
+        "کمک به هضم"]
+    },
+    {
+      "name": "ترنجبین",
+      "scientific": "Alhagi maurorum",
+      "image": "img/plants/tarangebin.jpg",
+      "benefits": [
+        "تسکین زخم معده",
+        "بهبود عملکرد کبد",
+        "کاهش التهاب پوست"]
+    },
+    {
+      "name": "خارشتر",
+      "scientific": "Alhagi maurorum",
+      "image": "img/plants/kharshotor.jpg",
+      "benefits": [
+        "ادرار آور",
+        "ضد التهاب",
+        "کمک به کبد"]
+    }
+  ],
+  "قزوین":[
+    {
+      "name": "زرشک کوهی",
+      "scientific": "Berberis integerrima",
+      "image": "img/plants/zereshk.jpg",
+      "benefits": [
+        "تقویت سیستم ایمنی",
+        "کمک به کبد",
+        "کمک به کنترل قند خون"]
+    },
+    {
+      "name": "پونه کوهی",
+      "scientific": "Mentha longifolia",
+      "image": "img/plants/pooneh.jpg",
+      "benefits": [
+        "ضد نفخ",
+        "خوشبو کننده",
+        "کمک به هضم"]
+    },
+    {
+      "name": "شیرین بیان",
+      "scientific": "Glycyrrhiza glabra",
+      "image": "img/plants/shirinbayan.jpg",
+      "benefits": [
+        "کمک به گلو",
+        "کمک به معده",
+        "تقویت سیستم ایمنی"]
+    }
+  ],
+
+  "قم": [
+    {
+      "name": "شکر تیغال",
+      "scientific": "Echinops spp.",
+      "image": "img/plants/shekartigal.jpg",
+      "benefits": [
+        "ضد تومور",
+        "بهبود زخم",
+        "ضد التهاب"]
+    },
+    {
+      "name": "کنجد",
+      "scientific": "Sesamum indicum",
+      "image": "img/plants/konged.jpg",
+      "benefits": [
+        "دارای ویتامین B",
+        "مفید برای مو",
+        "سلامت کبد"]
+    },
+    {
+      "name": "موسیر",
+      "scientific": "Allium stipitatum",
+      "image": "img/plants/gazroghani.jpg",
+      "benefits": [
+        "ضد التهاب",
+        "تنظیم فشار خون",
+        "کاهش سردرد میگرنی"]
+    }
+  ],
+  "کردستان": [
+    {
+      "name": "سماق",
+      "scientific": "Rhus coriaria",
+      "image": "img/plants/somag.jpg",
+      "benefits": [
+        "آنتی اکسیدان",
+        "کمک به کنترل قند خون",
+        "مفید برای قلب"]
+    },
+    {
+      "name": "ریواس",
+      "scientific": "Rheum ribes",
+      "image": "img/plants/rivas.jpg",
+      "benefits": [
+        "دارای ویتامین C",
+        "کمک به گوارش",
+        "آنتی اکسیدان"]
+    },
+    {
+      "name": "سقز",
+      "scientific": "Pistacia khinjuk",
+      "image": "img/plants/sagez.jpg",
+      "benefits": [
+        "ضد باکتری",
+        "کمک به سلامت دهان",
+        "تقویت گوارش"]
+    }
+  ],
+  "کرمانشاه": [
+    {
+      "name": "گل ختمی",
+      "scientific": "Alcea rosea",
+      "image": "img/plants/golkhatmi.jpg",
+      "benefits": [
+        "نرم کننده گلو",
+        "ضد التهاب",
+        "کمک به سرفه"]
+    },
+    {
+      "name": "بابونه",
+      "scientific": "Matricaria chamomilla",
+      "image": "img/plants/baboneh.jpg",
+      "benefits": [
+        "آرام بخش",
+        "ضد التهاب",
+        "کمک به هضم"]
+    },
+    {
+      "name": "مرزه کوهی",
+      "scientific": "Satureja bachtiarica",
+      "image": "img/plants/marzehkohi.jpg",
+      "benefits": [
+        "ضد باکتری",
+        "ضد نفخ",
+        "کمک به هضم"]
+    }
+  ],
+  "کهگیلویه و بویراحمد": [
+    {
+      "name": "حاشا",
+      "scientific": "Zataria multiflora",
+      "image": "img/plants/hasha.jpg",
+      "benefits": [
+        "درمان درد معده",
+        "کاهش کلسترول",
+        "کمک به سوء هاضمه"]
+    },
+    {
+      "name": "بلوط ایرانی",
+      "scientific": "Quercus brantii",
+      "image": "img/plants/balootirani.jpg",
+      "benefits": [
+        "کمک به گوارش",
+        "ضد التهاب",
+        "ترمیم زخم"]
+    },
+    {
+      "name": "جاشیر",
+      "scientific": "Prangos ferulacea",
+      "image": "img/plants/gashir.jpg",
+      "benefits": [
+        "کمک به هضم",
+        "ضد میکروب",
+        "ضد التهاب"]
+    }
+  ],
+  "لرستان": [
+    {
+      "name": "شاه تره",
+      "scientific": "Fumaria officinalis",
+      "image": "img/plants/shahtareh.jpg",
+      "benefits": [
+        "اشتها آور",
+        "تب بر",
+        "ضد جوش"]
+    },
+    {
+      "name": "پرسیاوشان",
+      "scientific": "Adiantum capillus-veneris",
+      "image": "img/plants/parsiyavashan.jpg",
+      "benefits": [
+        "سلامت مو",
+        "ضد التهاب",
+        "کمک به تنفس"]
+    },
+    {
+      "name": "بلوط مازو",
+      "scientific": "Quercus infectoria",
+      "image": "img/plants/balootmazoo.jpg",
+      "benefits": ["قابض",
+        "ضد التهاب",
+        "کمک به ترمیم زخم"]
+    }
+  ],
+  "مرکزی": [
+    {
+      "name": "گل محمدی",
+      "scientific": "Rosa damascena",
+      "image": "img/plants/golmohamadi.jpg",
+      "benefits": [
+        "آرام بخش",
+        "معطر",
+        "مفید برای پوست"]
+    },
+    {
+      "name": "خاکشیر",
+      "scientific": "Descurainia sophia",
+      "image": "img/plants/khakshir.jpg",
+      "benefits": [
+        "کمک به گوارش",
+        "رفع عطش",
+        "کمک به کبد"]
+    },
+    {
+      "name": "کاسنی",
+      "scientific": "Cichorium intybus",
+      "image": "img/plants/kasni.jpg",
+      "benefits": [
+        "کمک به کبد",
+        "کمک به هضم",
+        "سرشار از آنتی اکسیدان"]
+    }
+  ],
+  "هرمزگان": [
+    {
+      "name": "مورینگا",
+      "scientific": "Moringa oleifera",
+      "image": "img/plants/Moringa.jpg",
+      "benefits": [
+        "سرشار از آنتی اکسیدان",
+        "تقویت سیستم ایمنی",
+        "کمک به سلامت پوست و مو"]
+    },
+    {
+      "name": "بارهنگ",
+      "scientific": "Plantago major",
+      "image": "img/plants/barhang.jpg",
+      "benefits": [
+        "درمان زخم",
+        "درمان عفونت مثانه",
+        "ضد سرفه"]
+    },
+    {
+      "name": "سپستان",
+      "scientific": "Cordia myxa",
+      "image": "img/plants/sepestan.jpg",
+      "benefits": [
+        "کاهش فشار خون",
+        "تب بر",
+        "درمان اسهال"]
+    }
+  ],
+  "همدان": [
+    {
+      "name": "سیر کوهی",
+      "scientific": "Allium stipitatum",
+      "image": "img/plants/sirkohi.jpg",
+      "benefits": [
+        "تقویت سیستم ایمنی",
+        "ضد باکتری",
+        "سلامت قلب"]
+    },
+    {
+      "name": "بومادران",
+      "scientific": "Achillea millefolium",
+      "image": "img/plants/bomadran.jpg",
+      "benefits": [
+        "ضد التهاب",
+        "کمک به هضم",
+        "دارای آنتی اکسیدان"]
+    },
+    {
+      "name": "چای کوهی",
+      "scientific": "Stachys lavandulifolia",
+      "image": "img/plants/chaykohi.jpg",
+      "benefits": [
+        "آرام بخش",
+        "ضد التهاب",
+        "کمک به گوارش"]
+    }
+  ]
+}

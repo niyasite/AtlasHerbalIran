@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>گیاهان استان</title>
+
+<style>
+
+  body{
+    font-family:tahoma;
+    background:#f5fff5;
+    padding:30px;
+}
+
+h1{
+    color:#2E7D32;
+    text-align:center;
+}
+
+.plant-card{
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    margin:20px auto;
+    max-width:700px;
+    box-shadow:0 4px 12px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.plant-card:hover{
+    transform:translateY(-5px);
+}
+
+.plant-card img{
+    width:100%;
+    max-height:650px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.plant-name{
+    color:#1B5E20;
+    margin-top:40px;
+    font-size: 30px;
+}
+
+.scientific{
+    color:#666;
+    font-style:italic;
+    font-size: 25px;
+}
+
+.benefits{
+    margin-top:10px;
+    line-height:2;
+    font-size: 20px;
+}
+
+  .cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+.card{
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 6px 20px rgba(0,0,0,.15);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:240px;
+object-fit:cover;
+}
+
+.content{
+padding:20px;
+}
+
+.content h2{
+color:#2E7D32;
+margin-bottom:10px;
+}
+
+.scientific{
+color:#666;
+font-style:italic;
+margin-bottom:15px;
+}
+
+.benefits li{
+margin-bottom:8px;
+}
+
+  button{
+    background: #2E7D32;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+  button:hover{
+    background: #1B5E20;
+  }
+
+  body{
+
+  font-family:tahoma;
+  background:#f5fff5;
+  padding:40px;
+
+  }
+
+h1{
+
+color:#2E7D32;
+
+}
+
+</style>
+
+</head>
+
+<body>
+<button onclick="window.location.href='atlas.html'">
+  🔙بازگشت به نقشه
+</button>
+
+<h1 id="title"></h1>
+<p style="color: #666;
+margin-top: 10px;
+font-size: 18px;
+">
+  اطلس گیاهان دارویی ایران انجمن گیاهان دارویی دبیرستان فرزانگان دکتر شاهی
+</p>
+
+
+<script>
+
+const params =
+new URLSearchParams(
+window.location.search
+);
+
+const province =
+params.get("province");
+
+
+document.getElementById("title")
+.innerText =
+"گیاهان دارویی استان " + province;
+
+fetch("data/plants.json")
+.then(response => response.json())
+.then(data => {
+
+const plants = data[province];
+
+if(!plants){
+
+document.body.innerHTML +=
+"<p>برای این استان اطلاعاتی ثبت نشده است.</p>";
+
+return;
+
+}
+
+plants.forEach(plant => {
+
+document.body.innerHTML += `
+
+<div class="plant-card">
+
+<img src="${plant.image}" alt="${plant.name}">
+
+<h2 class="plant-name">
+🌿 ${plant.name}
+</h2>
+
+<p class="scientific">
+${plant.scientific}
+</p>
+
+<div class="benefits">
+
+<b>خواص:</b>
+
+<ul>
+${plant.benefits.map(
+item => `<li>${item}</li>`
+).join("")}
+</ul>
+
+</div>
+
+</div>
+
+`;
+
+});
+
+});
+
+</script>
+
+</body>
+
+</html>

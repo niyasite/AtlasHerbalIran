@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>اطلس گیاهان دارویی ایران</title>
+
+<link rel="stylesheet"
+href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+<style>
+
+body{
+margin:0;
+font-family:tahoma;
+}
+
+#map{
+height:100vh;
+}
+
+
+.title{
+
+position:absolute;
+
+top:15px;
+right:15px;
+
+z-index:1000;
+
+background:white;
+
+padding:12px;
+
+border-radius:12px;
+
+box-shadow:0 0 15px rgba(0,0,0,.2);
+
+font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="title">
+🌿 اطلس گیاهان دارویی ایران
+</div>
+
+<div id="map"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script src="js/atlas.js"></script>
+
+</body>
+</html>
